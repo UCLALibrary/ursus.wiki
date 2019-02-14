@@ -1,4 +1,4 @@
-# UCLA Library Management - Ursus
+# Development Environment Setup with Docker
 
 <img align="left" width="150" src="http://digital2.library.ucla.edu/imageResize.do?contentFileId=78999&scaleFactor=0.4">
 
@@ -11,22 +11,15 @@ In 1984 to mark its 50th Anniversary, the UCLA Alumni Association commissioned "
 
 ---
 
-[![Build Status](https://travis-ci.org/UCLALibrary/ursus.svg?branch=master)](https://travis-ci.org/UCLALibrary/ursus)
-[![Apache 2.0 License](http://img.shields.io/badge/APACHE2-license-blue.svg)](./LICENSE)
-[![Coverage Status](https://coveralls.io/repos/github/UCLALibrary/ursus/badge.svg?branch=ci%2Fadd-coveralls)](https://coveralls.io/github/UCLALibrary/ursus?branch=ci%2Fadd-coveralls)
+## Follow these steps
 
---- 
+### Clone the repo from GitHub
 
-### Development Environment Initial Setup with Docker
+$ `git clone git@github.com:UCLALibrary/ursus.git`
+$ `cd ursus`
 
-First, clone the repo from GitHub:
-
-    git clone git@github.com:UCLALibrary Ursus.git
-    cd Ursus
-
-After that, you can run `docker-compose` to bring up the development environment:
-
-    docker-compose up
+### Bring up the development environment
+ursus$ `docker-compose up`
 
 The first time you create the environment, you'll also need to provision the databases.  
 From within the  Ursus` directory, run:
