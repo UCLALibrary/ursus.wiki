@@ -21,12 +21,15 @@ $ `cd ursus`
 ### Bring up the development environment
 ursus$ `docker-compose up`
 
+### Provision the databases
 The first time you create the environment, you'll also need to provision the databases.  
-From within the  Ursus` directory, run:
+From within the Ursus directory, run:
 
-    docker-compose run web bash
-    bundle exec rake db:setup
-    bundle exec rake Ursus:ingest:ladnn_sample
+ursus$ `docker-compose run web bash`  
+root@7db9b4cef76b:/ursus$ `bundle exec rake db:setup`  
+root@7db9b4cef76b:/ursus$ `bundle exec rake Ursus:ingest:ladnn_sample`
+
+Run all your Rails commands from this 
 
 If this succeeds without error, you've successfully created your Ursus environment and loaded some sample records.
 
