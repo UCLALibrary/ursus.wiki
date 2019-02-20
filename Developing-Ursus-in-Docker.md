@@ -18,8 +18,7 @@ The data you're viewing is coming from a solr instance, preloaded with data from
 
 #### Running the Test Suite
 
-1. Make sure are in the root tab 
-1. Make sure mysql is running
+1. Connect to a shell *inside* the container with `docker-compose run web bash`
 1. Run `bundle exec rspec spec`
 
 # Running against a local version of Californica
