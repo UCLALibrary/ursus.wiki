@@ -27,17 +27,12 @@ From within the Ursus directory, run:
 
 ursus$ `docker-compose run web bash`  
 root@7db9b4cef76b:/ursus$ `bundle exec rake db:setup`  
-root@7db9b4cef76b:/ursus$ `bundle exec rake Ursus:ingest:ladnn_sample`
-
-Run all your Rails commands from this 
 
 If this succeeds without error, you've successfully created your Ursus environment and loaded some sample records.
 
 To access some of the services that you'll need, try finding them at the following locations:
 
-- Ursus -> http://localhost:3000/
-- Fedora -> http://localhost:8080/fcrepo/rest
-- Solr -> http://localhost:8983/solr/#/
+- Ursus -> http://localhost:3003/
 
 #### Running the Test Suite
 
