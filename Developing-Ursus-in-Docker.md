@@ -19,3 +19,17 @@ The data you're viewing is coming from a solr instance, preloaded with data from
 1. Make sure are in the root tab 
 1. Make sure mysql is running
 1. Run `bundle exec rspec spec`
+
+# Running against a local version of Californica
+
+The standard developer environment comes prepopulated with data from [Californica-test](https://californica-test.library.ucla.edu). In order to use other data, you will need to run our management app Californica alongside Ursus. The file `docker-compose-with-californica.yml` is set up to allow this.
+
+First, follow the Californica instructions to get a local instance of Californica running on [port 3000].
+
+Then, run the database migration for ursus:
+`docker-compose -f docker-compose-with-californica.yml run web bundle exec rake db:setup`
+
+And start the app:
+`docker-compose -f docker-compose-with-californica.yml up`
+
+Unfortunately, you'll have to remember to explicitly specify the alternate docker-compose file every time you run a docker-compose command. For example, open a shell inside a container with `docker-compose -f docker-compose-with-californica.yml run web bash`, or run the test suite with `docker-compose -f docker-compose-with-californica.yml bundle exec rspec spec`.
