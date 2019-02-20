@@ -36,9 +36,9 @@ And start the app:
 
 Unfortunately, you'll have to remember to explicitly specify the alternate docker-compose file every time you run a docker-compose command. For example, open a shell inside a container with `docker-compose -f docker-compose-with-californica.yml run web bash`, or run the test suite with `docker-compose -f docker-compose-with-californica.yml bundle exec rspec spec`.
 
-# Running rails commands locally
+# Running rails commands natively
 
-It is possible to run rails locally against backing services running in docker. Personally, [I](https://github.com/andrewbenedictwallace/) run the rails server in docker but like to run tests and rake commands natively. This has the side benefit of maintaining a copy of Ursus' various dependency libraries in a place where a text editor can find them (they're not very good at digging through docker containers).
+It is possible to run rails natively against backing services running in docker. Personally, [I](https://github.com/andrewbenedictwallace/) run the rails server in docker but like to run tests and rake commands natively. This has the side benefit of maintaining a copy of Ursus' various dependency libraries in a place where a text editor can find them (they're not very good at digging through docker containers).
 
 [I](https://github.com/andrewbenedictwallace/) haven't worked out consistent instructions for doing this yet, however. Here's a rough outline:
 
