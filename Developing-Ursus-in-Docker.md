@@ -1,5 +1,7 @@
 # Prerequisites
 
+Docker, docker compose
+
 # Getting started
 
 ```
@@ -33,3 +35,14 @@ And start the app:
 `docker-compose -f docker-compose-with-californica.yml up`
 
 Unfortunately, you'll have to remember to explicitly specify the alternate docker-compose file every time you run a docker-compose command. For example, open a shell inside a container with `docker-compose -f docker-compose-with-californica.yml run web bash`, or run the test suite with `docker-compose -f docker-compose-with-californica.yml bundle exec rspec spec`.
+
+# Running rails commands locally
+
+It is possible to run rails locally against backing services running in docker. Personally, [I](https://github.com/andrewbenedictwallace/) run the rails server in docker but like to run tests and rake commands natively. This has the side benefit of maintaining a copy of Ursus' various dependency libraries in a place where a text editor can find them (they're not very good at digging through docker containers).
+
+[I](https://github.com/andrewbenedictwallace/) haven't worked out consistent instructions for doing this yet, however. Here's a rough outline:
+
+1. Install the proper version of ruby with rvm, rbenv, or similar.
+1. Change `config/solr.yml` and `config/blacklight.yml` to point to `http://localhost:8983/solr/calursus` by default.
+1. Point `config/database.yml` to `http://127.0.0.1:3306` by default. It's important to *not* use `localhost` here, because that would make the mysql client try to connect via a socket, which doesn't work with docker.
+1. Run `bundle install`
