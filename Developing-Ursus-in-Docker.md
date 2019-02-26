@@ -21,19 +21,29 @@ The data you're viewing is coming from a solr instance, preloaded with data from
 1. Connect to a shell *inside* the container with `docker-compose run web bash`
 1. Run `bundle exec rspec spec`
 
+---
+
 # Running against a local version of Californica
 
-The standard developer environment comes prepopulated with data from [Californica-test](https://californica-test.library.ucla.edu). In order to use other data, you will need to run our management app Californica alongside Ursus. The file `docker-compose-with-californica.yml` is set up to allow this.
+Sometime you will need to develop in an environment where Ursus and Californica are sharing the same Solr data.
 
-First, follow the Californica instructions to get a local instance of Californica running on [port 3000].
+In Ursus the standard developer environment comes pre-populated with data from [Californica-test](https://californica-test.library.ucla.edu). 
 
-Then, run the database migration for ursus:
-`docker-compose -f docker-compose-with-californica.yml run web bundle exec rake db:setup`
+In order to use other data, you will need to run our management app Californica alongside Ursus. The file `docker-compose-with-californica.yml` is set up to allow this.
 
-And start the app:
-`docker-compose -f docker-compose-with-californica.yml up`
+---
 
-Unfortunately, you'll have to remember to explicitly specify the alternate docker-compose file every time you run a docker-compose command. For example, open a shell inside a container with `docker-compose -f docker-compose-with-californica.yml run web bash`, or run the test suite with `docker-compose -f docker-compose-with-californica.yml bundle exec rspec spec`.
+1. Get your Californica environment running
+[Follow the Californica instructions to get a local instance of Californica running on `port 3000`](https://github.com/UCLALibrary/californica#getting-started)
+
+2. Get your Ursus environment running
+    + Spin up your environment and start the app:
+        + `docker-compose -f docker-compose-with-californica.yml up`
+
+    + Run the database migration
+        + `docker-compose -f docker-compose-with-californica.yml run web bundle exec rake db:setup`
+
+You'll have to remember to explicitly specify the alternate docker-compose file every time you run a docker-compose command. For example, open a shell inside a container with `docker-compose -f docker-compose-with-californica.yml run web bash`, or run the test suite with `docker-compose -f docker-compose-with-californica.yml bundle exec rspec spec`.
 
 # Running rails commands natively
 
