@@ -4,12 +4,10 @@ Docker, docker compose
 
 # Getting started
 
-```
-git clone git@github.com:UCLALibrary/ursus.git
-cd ursus
-docker-compose up
-docker-compose run web bundle exec rake db:setup
-```
+$ `git clone git@github.com:UCLALibrary/ursus.git`  
+$ `cd ursus`  
+$ `docker-compose up`  
+$ `docker-compose run web bundle exec rake db:setup`
 
 Ursus should now be running on [port 3003](http://localhost:3003).
 
