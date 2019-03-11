@@ -41,14 +41,14 @@ In order to use other data, you will need to run our management app Californica 
     + Run the database migration
         + `docker-compose -f docker-compose-with-californica.yml run web bundle exec rake db:setup`
 
-    + If you get a database error make sure that you are running californica as outlined abouve (1. Get your Californica environment running)
+    **Note:** If you get a database error make sure that you are running californica as outlined above (1. Get your Californica environment running)
 
-#### You will have to explicitly specify the alternate `docker-compose` file **every time** you run a `docker-compose` command
-For example:   
-+ Open a shell inside a container  
-`docker-compose -f docker-compose-with-californica.yml run web bash`
-+ Run the test suite  
-`docker-compose -f docker-compose-with-californica.yml run web bundle exec rspec spec`
+3. You will have to explicitly specify the alternate `docker-compose` file **every time** you run a `docker-compose` command  
+    For example:   
+    + Open a shell inside a container  
+        `docker-compose -f docker-compose-with-californica.yml run web bash`
+    + Run the test suite  
+        `docker-compose -f docker-compose-with-californica.yml run web bundle exec rspec spec`
 
 # Running rails commands natively
 
