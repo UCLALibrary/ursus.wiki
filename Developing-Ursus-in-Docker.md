@@ -46,7 +46,7 @@ For example:
 + Open a shell inside a container  
 `docker-compose -f docker-compose-with-californica.yml run web bash`
 + Run the test suite  
-`docker-compose -f docker-compose-with-californica.yml bundle exec rspec spec`
+`docker-compose -f docker-compose-with-californica.yml run web bundle exec rspec spec`
 
 # Running rails commands natively
 
