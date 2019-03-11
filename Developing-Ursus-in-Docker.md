@@ -41,7 +41,9 @@ In order to use other data, you will need to run our management app Californica 
     + Run the database migration
         + `docker-compose -f docker-compose-with-californica.yml run web bundle exec rake db:setup`
 
-#### You will have to explicitly specify the alternate `docker-compose` file every time you run a `docker-compose` command
+    + If you get a database error make sure that you are running californica as outlined abouve (1. Get your Californica environment running)
+
+#### You will have to explicitly specify the alternate `docker-compose` file **every time** you run a `docker-compose` command
 For example:   
 + Open a shell inside a container  
 `docker-compose -f docker-compose-with-californica.yml run web bash`
