@@ -1,2 +1,18 @@
-[Developing-Natively](https://github.com/UCLALibrary/ursus/wiki/Developing-Natively)
 
+
+### Contributing to Ursus
++ [Developing Natively](https://github.com/UCLALibrary/ursus/wiki/Developing-Natively)
++ [Developing Ursus in Docker](https://github.com/UCLALibrary/ursus/wiki/Developing-Ursus-in-Docker)
+
+---
+
+**Fedora** - http://localhost:8984/fcrepo/rest   
+**Solr** - http://localhost:8983/solr/#/   
+**Hyrax/Apache** - http://localhost:3000/   
+**Sidekiq** - http://localhost:3000/sidekiq   
+
+---
+
+### [More Notes on working with Ursus & Californica](https://github.com/UCLALibrary/amalgamated-samvera)
+
+---
