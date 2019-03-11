@@ -1,6 +1,6 @@
 # Prerequisites
-
-Docker, docker compose
++ [Docker](https://docs.docker.com/install), 
++ [Docker Compose](https://docs.docker.com/compose/install/)  
 
 # Getting started
 
