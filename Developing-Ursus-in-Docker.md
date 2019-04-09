@@ -53,6 +53,17 @@ In order to use other data, you will need to run our management app Californica 
     + Run the test suite  
         `docker-compose -f docker-compose-with-californica.yml run web bundle exec rspec spec`
 
+# Running `byebug` to debug code
+### To debug code running under the development web server container
+  1. add a `byebug` call in the code you want to debug
+  1. restart the web container by running `docker-compose restart web`
+  1. run docker ps and get the <ID> of the ursus/web container.
+  1. run `docker attach <ID>` and press enter. You'll be able to access the byebug prompt.
+
+### To open a debug prompt within the test suite
+  1. add a `byebug` call in the code you want to debug
+  1. run your test suite in the way you normally do
+
 # Running rails commands natively
 
 It is possible to run rails natively against backing services running in docker. Personally, [I](https://github.com/andrewbenedictwallace/) run the rails server in docker but like to run tests and rake commands natively. This has the side benefit of maintaining a copy of Ursus' various dependency libraries in a place where a text editor can find them (they're not very good at digging through docker containers).
