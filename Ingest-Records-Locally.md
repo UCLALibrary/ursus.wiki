@@ -1,6 +1,7 @@
 ### Ingest Records Locally
-You can ingest a small amount of records through the rake commands 
-$ `bundle exec rake
+You can ingest a small amount of records through the rake commands  
+$ `bundle exec rake californica:ingest:connell_sample`  
+$ `bundle exec rake californica:ingest:ladnn_sample`
 
 If you need a lot of files follow these directions.
 
