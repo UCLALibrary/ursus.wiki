@@ -19,6 +19,13 @@ The data you're viewing is coming from a solr instance, preloaded with data from
 1. Connect to a shell *inside* the container with `docker-compose run web bash`
 1. Run `bundle exec rspec spec`
 
+
+#### Where everything comes from.
+
+The primary docker-compose.yml uses a clone of ursus-test's (??? dev? stage? prod?) solr index. This enables you to run a local instance of ursus while using our test servers to obtain IIIF manifests and image tiles.
+
+Unfortunately the solr index has to be manually obtained from our backups and checked in to the [UCLALibrary/docker-solr-ursus](https://github.com/UCLALibrary/docker-solr-ursus) repo, which will trigger a build of [uclalibrary/solr-ursus](https://cloud.docker.com/u/uclalibrary/repository/docker/uclalibrary/solr-ursus) on dockerhub.
+
 ---
 
 # Running against a local version of Californica
