@@ -3,7 +3,7 @@ You can ingest a small amount of records through the rake commands
 $ `bundle exec rake californica:ingest:connell_sample`  
 $ `bundle exec rake californica:ingest:ladnn_sample`
 
-If you need a lot of files follow these directions.
+#### If you need a lot of files follow these directions.
 
 You will need to have your [local Californica running](https://github.com/UCLALibrary/californica/wiki/Docker-Setup-for-Californica-&-Ursus).
 
