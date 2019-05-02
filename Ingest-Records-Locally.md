@@ -1,5 +1,14 @@
 ### Ingest Records Locally
-You can ingest a small amount of records through the rake commands but if you need a lot of files follow these directions.
+You can ingest a small amount of records through the rake commands 
+$ `bundle exec rake
+
+If you need a lot of files follow these directions.
+
+You will need to have your [local Californica running](https://github.com/UCLALibrary/californica/wiki/Docker-Setup-for-Californica-&-Ursus).
+
+
+---
+
 1. Go to https://github.com/UCLALibrary/eureka and download the csv files you want to use.
     + Bennet has 79 records  
     + Connell has 502 records
