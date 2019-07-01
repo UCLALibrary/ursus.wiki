@@ -1,8 +1,11 @@
 ### What are smoke tests?
-refers to testing the basic functionality of the build  
+Smoke tests are a subset of test cases that cover the most important functionality of a component or system, used to aid assessment of whether main functions of the software appear to work correctly. They refer to testing the basic functionality of the build.
+  
 Also referred to as also confidence testing, sanity testing, build verification test and build acceptance testing.
 
-Verifies critical functionalities like did the application start successfully.
+They verify critical functionalities like; "Did the application start successfully?".
+
+A daily build and smoke test is among industry best practices. 
 
 ### Smoke Testing - Features:
 * Identifying the business critical functionalities that a product must satisfy.
@@ -11,12 +14,11 @@ Verifies critical functionalities like did the application start successfully.
 * Smoke Tests enables uncovering obvious errors which saves time and effort of test team.
 
 Smoke Tests can be manual or automated.
-https://www.guru99.com/smoke-sanity-testing.html
-https://www.guru99.com/smoke-testing.html
-http://softwaretestingfundamentals.com/smoke-testing/
-https://www.tutorialspoint.com/software_testing_dictionary/smoke_testing.htm
-https://en.wikipedia.org/wiki/Smoke_testing_(software)
-
+* https://www.guru99.com/smoke-sanity-testing.html
+* https://www.guru99.com/smoke-testing.html
+* http://softwaretestingfundamentals.com/smoke-testing/
+* https://www.tutorialspoint.com/software_testing_dictionary/smoke_testing.htm
+* https://en.wikipedia.org/wiki/Smoke_testing_(software)
 
 ## How to Run the smoke tests
 $ `docker-compose -f docker-compose-with-californica.yml run web bundle exec rspec --tag smoketest spec/smoketests`
@@ -46,3 +48,18 @@ if loaded from LADNN we expect there to be at least a couple facets
 It grows over time - (these tests will change over time)  
 It has tests for search relevancy that exercise various search features (e.g., AND vs OR testing  
 Add a facet spec
+
+---
+
+Advantages of Smoke testing
+Here are few advantages listed for Smoke Testing.
+
+Easy to perform testing
+Defects will be identified in early stages.
+Improves the quality of the system
+Reduces the risk
+Progress is easier to access.
+Saves test effort and time
+Easy to detect critical errors and correction of errors.
+It runs quickly
+Minimises integration risks
