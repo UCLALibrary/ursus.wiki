@@ -6,7 +6,7 @@
 
 $ `git clone git@github.com:UCLALibrary/ursus.git`  
 $ `cd ursus`  
-$ `docker-compose run web bundle exec rake db:setup`  
+$ `docker-compose run web bundle exec rails db:setup`  
 $ `docker-compose up`  
 
 Ursus should now be running on [port 3003](http://localhost:3003).
