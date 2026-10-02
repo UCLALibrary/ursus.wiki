@@ -1,3 +1,11 @@
+> [!WARNING]
+> **Deprecated documentation**
+>
+> This page is retained for historical reference and may no longer describe
+> the current Ursus application or development environment.
+>
+> For current documentation, start with [[Solr in Ursus]].
+
 # Prerequisites
 + [Docker](https://docs.docker.com/install) 
 + [Docker Compose](https://docs.docker.com/compose/install/)  
