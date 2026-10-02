@@ -1,3 +1,12 @@
+> [!WARNING]
+> **Deprecated documentation**
+>
+> This page is retained for historical reference and may no longer describe
+> the current Ursus application or development environment.
+>
+> For current documentation, start with [[Solr in Ursus]].
+
+
 The official way to run ursus is [with Docker](https://github.com/UCLALibrary/ursus/wiki/Docker-Setup). As an alternative, ursus and its required services can be run natively, as described by this page. These instructions are not supported and not likely to be maintained.
 
 ### Development environment without Docker
