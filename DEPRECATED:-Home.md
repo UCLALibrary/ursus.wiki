@@ -1,3 +1,11 @@
+> [!WARNING]
+> **Deprecated documentation**
+>
+> This page is retained for historical reference and may no longer describe
+> the current Ursus application or development environment.
+>
+> For current documentation, start with [[Solr in Ursus]].
+
 ### Ursus is designed as the public interface for UCLA's digital library content
 
 ---
