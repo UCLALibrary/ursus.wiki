@@ -1,3 +1,14 @@
+> [!WARNING]
+> **Deprecated documentation**
+>
+> This page is retained for historical reference and may no longer describe
+> the current Ursus application or development environment.
+>
+> For current documentation, start with [[Solr in Ursus]].
+
+
+
+
 ## Californica in Docker
 <details><summary>FOLLOW THESE DIRECTIONS TO GET IT SET UP</summary>
 
