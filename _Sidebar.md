@@ -21,7 +21,7 @@
 
 - [[DEPRECATED: Developing Natively]]
 - [[DEPRECATED: Developing Ursus in Docker]]
-- [[DEPRECATED: Docker Setup for Californica]]
+- [[DEPRECATED: Docker Setup for Californica & Ursus]]
 - [[DEPRECATED: Home]]
 - [[DEPRECATED: Ingest Records Locally]]
 - [[DEPRECATED: Smoke Tests]]
