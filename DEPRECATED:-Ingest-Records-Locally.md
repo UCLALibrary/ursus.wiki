@@ -1,3 +1,13 @@
+> [!WARNING]
+> **Deprecated documentation**
+>
+> This page is retained for historical reference and may no longer describe
+> the current Ursus application or development environment.
+>
+> For current documentation, start with [[Solr in Ursus]].
+
+
+
 ### Ingest Records Locally
 You can ingest a small amount of records through the rake commands  
 $ `bundle exec rake californica:ingest:connell_sample`  
