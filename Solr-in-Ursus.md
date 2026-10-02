@@ -161,6 +161,11 @@
 
   See **Solr Field Naming and Types** before adding or changing a Solr field.
 
+> [!NOTE]
+> **Documentation in progress**
+>
+> This Solr documentation is currently being developed. Some pages and links referenced below have not been created yet and will be added as the documentation is completed.
+
   ## Wiki guide
 
   | I want to understand... | Wiki page |
